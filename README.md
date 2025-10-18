@@ -15,4 +15,4 @@ A collection of simple C++ programs to practice and learn the fundamentals.
 
 Birti Kaur
 
-#### ps its still being edited
+#### ps its still under process (being edited)
