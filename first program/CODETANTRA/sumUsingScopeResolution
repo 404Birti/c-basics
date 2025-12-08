@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+
+// Define a global function for addition
+int add(int a, int b) {
+	return a+b;
+
+	
+}
+
+/* Define a class with a method that uses the 
+ scope resolution operator to call the global function */
+class Calculator {
+public:
+	void calculateSum(int x, int y) {
+		int sum = ::add(x,y);
+		cout<<"Sum of "<<x<<" and "<<y<<" is: "<<sum<<endl;
+			}
+			
+
+        // Using the scope resolution operator to call the global function add
+        
+        
+};
+
+int main() {
+    int num1, num2;
+    std::cout << "Enter two numbers: ";
+    std::cin >> num1 >> num2;
+    Calculator calc;
+    calc.calculateSum(num1, num2);
+    return 0;
+}
