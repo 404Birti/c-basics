@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+ bool isPrime(int num){
+	 if (num<=1) return false;
+
+	 for(int i=2;i*i<=num;i++){
+
+		 if (num% i ==0)
+			 return false;
+	 }
+	 return true;
+ }
+void generatePrimesInRange(int lower , int upper){
+	for (int i = lower;i<=upper;i++){
+		if (isPrime(i)){
+			cout<<i<<" ";
+		}
+	}
+	cout<<endl;
+}
+
+
+
+
+
+
+
+int main() {
+    int lower, upper;
+    cin >> lower >> upper;
+    generatePrimesInRange(lower, upper);
+    return 0;
+}
